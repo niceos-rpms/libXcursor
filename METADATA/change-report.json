@@ -1,0 +1,64 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libXcursor",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.2.3-1",
+        "old": "1.2.3-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libXcursor",
+        "old": "libXcursor"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.2.3",
+        "old": "1.2.3"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 2,
+      "old_total": 2,
+      "removed": [],
+      "unchanged": [
+        "index.theme",
+        "libXcursor-1.2.3.tar.xz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "4a338053a4e3e16cd7ebec0857565dc5c66d2dafc0ed7f3a7f9378a83f2ad14f",
+      "exists_in_core": true,
+      "new_sha256": "4a338053a4e3e16cd7ebec0857565dc5c66d2dafc0ed7f3a7f9378a83f2ad14f",
+      "old_lock_sha256": "4a338053a4e3e16cd7ebec0857565dc5c66d2dafc0ed7f3a7f9378a83f2ad14f"
+    },
+    "spec_file": "libXcursor.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libXcursor",
+  "run_id": "20260427T175349Z"
+}

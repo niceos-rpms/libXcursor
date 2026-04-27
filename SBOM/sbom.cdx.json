@@ -1,0 +1,146 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.x.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "HPND-sell-variant"
+          }
+        }
+      ],
+      "name": "libXcursor",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libXcursor"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.2.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "4a338053a4e3e16cd7ebec0857565dc5c66d2dafc0ed7f3a7f9378a83f2ad14f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "94674b110a076b13ece01025359e99b33f581f3e89481bc253ff76def50d41a6"
+        }
+      ],
+      "purl": "pkg:rpm/libXcursor@1.2.3-1",
+      "type": "library",
+      "version": "1.2.3-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fde9402dd4cfe79da71e2d96bb980afc5e6ff4f8a7d74c159e1966afb2b2c2c0"
+        }
+      ],
+      "name": "libXcursor-1.2.3.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.x.org/pub/individual/lib/libXcursor-1.2.3.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libXcursor-1.2.3.tar.xz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9e2707bc3466b848a70687ae34b505930b9c260a49b3d2f014145e70c4cddcd6"
+        }
+      ],
+      "name": "index.theme",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/libXcursor/raw/rawhide/f/index.theme"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "index.theme"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://www.x.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "HPND-sell-variant"
+          }
+        }
+      ],
+      "name": "libXcursor",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libXcursor"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.2.3-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "4a338053a4e3e16cd7ebec0857565dc5c66d2dafc0ed7f3a7f9378a83f2ad14f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "94674b110a076b13ece01025359e99b33f581f3e89481bc253ff76def50d41a6"
+        }
+      ],
+      "purl": "pkg:rpm/libXcursor@1.2.3-1",
+      "type": "library",
+      "version": "1.2.3-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,120 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libxcursor:libxcursor:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "libX11-devel >= 1.5.99.902",
+      "libXfixes-devel",
+      "libXrender-devel >= 0.8.2",
+      "libtool",
+      "make",
+      "pkgconfig",
+      "xorg-x11-proto-devel",
+      "xorg-x11-util-macros"
+    ],
+    "Requires": [
+      "libX11 >= 1.5.99.902",
+      "libXcursor = 1.2.3-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libXcursor@1.2.3-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "94674b110a076b13ece01025359e99b33f581f3e89481bc253ff76def50d41a6",
+  "metadata_format": 2,
+  "package_dir": "libXcursor",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libXcursor.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libXcursor-1.2.3.tar.xz",
+        "gost12": "37150f18e70edf53b21cefd4c724a578fd9810ba8ba78b489ebcda97ded5f984",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libXcursor-1.2.3.tar.xz",
+        "remote_url": "https://www.x.org/pub/individual/lib/libXcursor-1.2.3.tar.xz",
+        "sha256": "fde9402dd4cfe79da71e2d96bb980afc5e6ff4f8a7d74c159e1966afb2b2c2c0",
+        "size": 292764,
+        "token": "https://www.x.org/pub/individual/lib/libXcursor-1.2.3.tar.xz",
+        "wanted": "libXcursor-1.2.3.tar.xz"
+      },
+      {
+        "dst_name": "index.theme",
+        "gost12": "8f1350356bb2d23573b62ec55fa987cf7a4320e743c1fa945b337a6188117764",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "index.theme",
+        "remote_url": "https://src.fedoraproject.org/rpms/libXcursor/raw/rawhide/f/index.theme",
+        "sha256": "9e2707bc3466b848a70687ae34b505930b9c260a49b3d2f014145e70c4cddcd6",
+        "size": 30,
+        "token": "https://src.fedoraproject.org/rpms/libXcursor/raw/rawhide/f/index.theme",
+        "wanted": "index.theme"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 2,
+    "total": 2
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.2.3-1",
+    "gost12": "e5dda0deb8c4e15a66271830c78cfb89f6e07bb0ac0e3e0310afb8946e9dbcdb",
+    "license": "HPND-sell-variant",
+    "name_tag": "libXcursor",
+    "preprocessed_sha256": "175cc01e52c292511b620862ed16c48c02ea9cea6bd0f40d323e277fe8cd2144",
+    "release": "1",
+    "sha256": "4a338053a4e3e16cd7ebec0857565dc5c66d2dafc0ed7f3a7f9378a83f2ad14f",
+    "summary": "Library for handling cursors in the X Window System",
+    "url": "http://www.x.org",
+    "version": "1.2.3"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "src.fedoraproject.org",
+      "www.x.org"
+    ]
+  }
+}
